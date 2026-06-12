@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Src/">
+    <Project Path="Src/Mert1s.MyCache/Mert1s.MyCache.csproj" />
+    <Project Path="Src/Mert1s.MyCache.PostgreSql/Mert1s.MyCache.PostgreSql.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/UnitTests/Mert1s.MyCache.UnitTests.csproj" />
+    <Project Path="Tests/IntegrationTests/Mert1s.MyCache.PostgreSql.IntegrationTests.csproj" />
+  </Folder>
+</Solution>

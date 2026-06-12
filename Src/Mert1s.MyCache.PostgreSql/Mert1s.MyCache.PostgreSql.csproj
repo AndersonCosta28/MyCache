@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <PackageId>Mert1s.MyCache.PostgreSql</PackageId>
+    <Authors>Anderson Costa</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Description>PostgreSQL implementation of Mert1s.MyCache.</Description>
+    <PackageProjectUrl>https://github.com/AndersonCosta28/MyCache</PackageProjectUrl>
+    <IncludeReadmeInNuGetPackage>true</IncludeReadmeInNuGetPackage>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.5" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="9.0.5" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="9.0.5" />
+    <PackageReference Include="Npgsql" Version="9.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Mert1s.MyCache\Mert1s.MyCache.csproj" />
+  </ItemGroup>
+
+</Project>

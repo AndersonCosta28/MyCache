@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <PackageId>Mert1s.MyCache</PackageId>
+    <Authors>Anderson Costa</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <Description>Domain-agnostic cache abstractions for .NET projects.</Description>
+    <PackageProjectUrl>https://github.com/AndersonCosta28/MyCache</PackageProjectUrl>
+    <IncludeReadmeInNuGetPackage>true</IncludeReadmeInNuGetPackage>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+</Project>
